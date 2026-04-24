@@ -91,6 +91,7 @@
 - [Kubeflow 소개와 활용법](https://youtu.be/szygR7G3ZY8)(Kor) : 두다지에서 어떻게 활용하고 있는지 발표해주신 자료
 - [Kubeflow Handson Kubeflow](https://www.youtube.com/watch?v=cFXplM3IdyI) : 핸즈온 실습 영상 
 - [딥러닝 추천 시스템 in production](https://medium.com/daangn/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EC%B6%94%EC%B2%9C-%EC%8B%9C%EC%8A%A4%ED%85%9C-in-production-fa623877e56a)(Kor) : 당근마켓에서 Kubeflow pipeline을 활용한 사례 글
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 
 
