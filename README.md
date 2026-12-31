@@ -69,6 +69,7 @@
 ### Experiment
 - [머신러닝 실험을 도와줄 Python Sacred 소개 ](https://zzsza.github.io/mlops/2019/07/21/python-sacred/)(Kor)
 - [Sacred와 Omniboard를 활용한 실험 및 로그 모니터링](https://zzsza.github.io/mlops/2019/07/22/sacred-with-omniboard/)(Kor)
+- [MLflow measurement integration](https://github.com/neomundi-io/neomundi-integrations/tree/main/integrations/mlflow)(Eng)
 
 
 
